@@ -37,6 +37,15 @@ exclude:
 defaults:
   - scope:
       path: ""
+    values:
+      locale: en_US
+      image:
+        path: /assets/og-image.jpg
+        width: 1200
+        height: 630
+        alt: Mojimo app icon with the tagline Read Japanese anywhere on your phone
+  - scope:
+      path: ""
       type: posts
     values:
       layout: post

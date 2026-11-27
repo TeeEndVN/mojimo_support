@@ -1,7 +1,11 @@
 ---
 title: "Using Mojimo to read your Japanese gacha games on Android"
 description: "Read the story, events and menus of Japanese gacha games on Android. Scan the screen with Mojimo and look up every word without leaving the game."
-image: /assets/blog/gacha/4-word-lookup.jpg
+image:
+  path: /assets/blog/gacha/og.jpg
+  width: 1200
+  height: 630
+  alt: Mojimo scan result and word card for 明日 (tomorrow), over a game screen
 ---
 
 Japanese servers get events and story chapters first, often untranslated. You can't copy text out of a game, and camera translators mean juggling two devices.

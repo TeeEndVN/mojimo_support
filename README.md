@@ -80,12 +80,17 @@ Posts are Markdown files in [`_posts/`](_posts) named `YYYY-MM-DD-slug.md`; the 
 ---
 title: "Post title"
 description: "One or two sentences for search results and the blog list."
-image: /assets/blog/slug/cover.jpg
+image:
+  path: /assets/blog/slug/og.jpg
+  width: 1200
+  height: 630
+  alt: What the preview image shows
 ---
 ```
 
 - Put images in `assets/blog/<slug>/`, about 900px wide JPEG, each with alt text and a caption.
 - `jekyll-seo-tag` adds the title, description, canonical URL, Open Graph and X tags, and `BlogPosting` JSON-LD.
+- `image` is the link preview: a 1200x630 JPEG with alt text. A page without one gets the site's `og-image.jpg` and its alt text, and every page gets `og:locale` `en_US`, from `defaults` in [`_config.yml`](_config.yml). The first post's preview (`assets/blog/gacha/og.jpg`) is its word lookup screenshot centred on the landing page preview's blue.
 - Use only the hyphen `-`, never em or en dashes (see [`CLAUDE.md`](CLAUDE.md)).
 - Preview locally (Ruby 4 works with the pinned [`Gemfile`](Gemfile)):
 
